@@ -1,3 +1,3 @@
 export const environment = {
-    apiBaseUrl: 'https://prod.codepulse.com'
+    apiBaseUrl: 'https://blogapi-p87r.onrender.com'
 };
